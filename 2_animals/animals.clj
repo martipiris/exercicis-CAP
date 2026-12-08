@@ -1,3 +1,5 @@
+; Òscar Montiel Robles, Martí Piris Grau
+
 (require '[clojure.string :as string])
 
 (defn parlarn [animal cops]

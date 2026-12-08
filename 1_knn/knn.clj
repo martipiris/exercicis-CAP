@@ -1,3 +1,5 @@
+; Òscar Montiel Robles, Martí Piris Grau
+
 (defn pairs [v w]
   (for [i (range (count v))] [(get v i) (get w i)])
  )
@@ -31,4 +33,8 @@
                     result
                     (inc result)))) 0))
      (count v))
+  )
+
+(defn knn [dist dataset]
+  ;implementar
   )
